@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- External Storage -->
+    <external-path
+        name="external"
+        path="." />
+
+    <!-- External Files Directory -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- External Cache Directory -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+
+    <!-- Internal Files Directory -->
+    <files-path
+        name="files"
+        path="." />
+
+    <!-- Internal Cache Directory -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Untuk foto task -->
+    <external-files-path
+        name="task_images"
+        path="Pictures/" />
+
+    <!-- Untuk Android 10+ -->
+    <external-files-path
+        name="my_images"
+        path="." />
+
+</paths>

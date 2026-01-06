@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- State when checked -->
+    <item android:drawable="@drawable/ic_check_circle" android:state_checked="true"/>
+
+    <!-- State when unchecked -->
+    <item android:drawable="@drawable/ic_unchecked" android:state_checked="false"/>
+
+    <!-- Default state (unchecked) -->
+    <item android:drawable="@drawable/ic_unchecked"/>
+
+</selector>
